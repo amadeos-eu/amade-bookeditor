@@ -24,7 +24,7 @@ public final class AmadeBookEditorApplication {
             System.out.println("amade-bookeditor " + version());
             return;
         }
-        AmadeApplication.launch(APP, injector -> {
+        AmadeApplication.launchSingle(APP, args, injector -> {
             MainWindow window = injector.getInstance(MainWindow.class);
             window.setVisible(true);
             window.start(List.of(args));
